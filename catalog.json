@@ -1,0 +1,488 @@
+[
+  {
+    "name": "gamecraft",
+    "group": "gamecraft",
+    "path": "skills/gamecraft",
+    "description": "Start here for any game-development task - works out which engine or framework the project uses from its files, then loads only the gamecraft skills that fit (engine skills, engine-neutral systems, genre rules, art and audio, shipping). Use when the user says \"make a game\", \"add a feature to my game\", \"my player/enemy/camera/save/UI doesn't work\", names an engine (Godot, Unity, Unreal, Roblox, GameMaker, Phaser, PixiJS, three.js, Bevy, pygame, LÖVE, MonoGame, raylib) or a genre (platformer, roguelike, tower defense, deckbuilder, idle, visual novel), or asks about a game jam, playtest or Steam/itch/mobile release."
+  },
+  {
+    "name": "godot-animation",
+    "group": "godot",
+    "path": "skills/godot/godot-animation",
+    "description": "Animate Godot 4 games with AnimationPlayer (libraries, RESET track, method call and audio tracks), AnimationTree state machines, blend spaces and one-shots driven from code, root motion, and Tweens for procedural motion and UI juice. Use when \"set up an AnimationTree\", \"state machine travel\", \"blend walk and run\", \"play attack animation once\", \"call a function at a frame\", \"animation_finished not firing\", \"tween a property\", \"screen shake\", or \"AnimationPlayer play does nothing\"."
+  },
+  {
+    "name": "godot-character-2d",
+    "group": "godot",
+    "path": "skills/godot/godot-character-2d",
+    "description": "Build responsive CharacterBody2D controllers in Godot 4 - a side-view platformer with acceleration, coyote time, jump buffering, variable jump height, slopes and drop-through one-way platforms, plus a top-down 8-way mover. Use when \"make a 2D platformer player\", \"jump feels floaty\", \"add coyote time\", \"jump buffer\", \"player slides down slopes\", \"drop through platform\", \"top-down movement\", or \"character sticks to walls\" in Godot."
+  },
+  {
+    "name": "godot-character-3d",
+    "group": "godot",
+    "path": "skills/godot/godot-character-3d",
+    "description": "Build CharacterBody3D controllers in Godot 4 - first-person with captured mouse look, third-person with a SpringArm3D camera and camera-relative movement, gravity from get_gravity(), jumping, slopes, and stepping up stairs. Use when \"make an FPS controller\", \"third person camera\", \"mouse look in Godot\", \"camera clips through walls\", \"player can't climb stairs\", \"slides down slopes\", or \"character jitters\" in a Godot 3D project."
+  },
+  {
+    "name": "godot-export-and-ci",
+    "group": "godot",
+    "path": "skills/godot/godot-export-and-ci",
+    "description": "Export Godot 4 games reliably - export presets and export_presets.cfg, export templates, headless command-line builds (--headless --import --export-release), web exports with or without threads (COOP/COEP headers, single-threaded, itch.io and GitHub Pages), a GitHub Actions workflow that tests and exports, and running GDScript tests headless with a tiny SceneTree runner, GUT or gdUnit4. Use when \"export my Godot game\", \"build from the command line\", \"set up CI for Godot\", \"GitHub Actions Godot export\", \"web build shows SharedArrayBuffer error\", \"black screen on itch.io\", \"run tests headless\", or \"export templates missing\"."
+  },
+  {
+    "name": "godot-gdscript-style",
+    "group": "godot",
+    "path": "skills/godot/godot-gdscript-style",
+    "description": "Write and review typed GDScript 2.0 the way Godot 4 expects - static types, @export/@onready, class_name, warnings as errors, a fixed code layout, and porting Godot 3 scripts. Use when writing a new .gd script, \"add types to this script\", \"clean up my GDScript\", \"turn on static typing warnings\", \"port this Godot 3 script to Godot 4\", or fixing errors like \"Identifier not declared\" after an upgrade."
+  },
+  {
+    "name": "godot-physics",
+    "group": "godot",
+    "path": "skills/godot/godot-physics",
+    "description": "Set up Godot 4 physics correctly - choosing StaticBody, CharacterBody, RigidBody, AnimatableBody and Area nodes, a named collision layer/mask table, hitboxes and hurtboxes, raycasts and shape queries through PhysicsDirectSpaceState, Jolt Physics in 4.4+, physics tick rate and physics interpolation. Use when \"objects pass through each other\", \"set up collision layers\", \"Area2D not detecting\", \"raycast from the camera\", \"which physics body should I use\", \"switch to Jolt\", \"physics jitter\", or \"RigidBody teleport\" in Godot."
+  },
+  {
+    "name": "godot-save-and-resources",
+    "group": "godot",
+    "path": "skills/godot/godot-save-and-resources",
+    "description": "Store game data in Godot 4 - custom Resource classes for authored data (items, enemies, levels), save games and settings in user:// with JSON, ConfigFile, binary store_var or .tres, safe atomic writes, versioned save migration, and background loading with ResourceLoader.load_threaded_request plus a loading screen. Use when \"save and load the game\", \"make an item database\", \"custom resource\", \"settings file\", \"where does user:// go\", \"save file got corrupted\", \"old saves break after update\", \"loading screen\", or \"load a level without freezing\"."
+  },
+  {
+    "name": "godot-scenes-and-nodes",
+    "group": "godot",
+    "path": "skills/godot/godot-scenes-and-nodes",
+    "description": "Structure Godot 4 projects as small reusable scenes - composition, instancing from code, unique node names (%), autoloads, node ownership, safe text edits of .tscn files, and repairing broken res:// paths and uid:// references. Use when \"how should I structure my scenes\", \"instance a scene from code\", \"get_node returns null\", \"make a global singleton/autoload\", \"moved files and now scenes are broken\", \"invalid UID\" warnings, or editing a .tscn by hand."
+  },
+  {
+    "name": "godot-shaders",
+    "group": "godot",
+    "path": "skills/godot/godot-shaders",
+    "description": "Write Godot 4 shaders in the Godot shading language - canvas_item for 2D and spatial for 3D, uniforms with hints, setting parameters from GDScript, per-instance and global uniforms, and ready effects (hit flash, dissolve, outline, water, rim light, screen distortion), plus when to use VisualShader. Use when \"make a hit flash shader\", \"dissolve effect\", \"sprite outline\", \"water shader in Godot\", \"shader parameter not changing\", \"all enemies flash at once\", \"convert Godot 3 shader\", or \"write a .gdshader\"."
+  },
+  {
+    "name": "godot-signals",
+    "group": "godot",
+    "path": "skills/godot/godot-signals",
+    "description": "Wire Godot 4 nodes together with typed signals - declaring and emitting, connecting with Callables and bind, one-shot and deferred connections, an event-bus autoload, the signal-up/call-down rule, and await for timers, animations and custom signals. Use when \"connect a signal in code\", \"how do nodes talk to each other\", \"signal not firing\", \"make a global event bus\", \"wait until the animation finishes\", \"await a timer\", or porting connect(\"signal\", self, \"method\") from Godot 3."
+  },
+  {
+    "name": "godot-tilemaps",
+    "group": "godot",
+    "path": "skills/godot/godot-tilemaps",
+    "description": "Build 2D levels with Godot 4 TileMapLayer and TileSet - atlas setup, physics/navigation/occlusion layers, terrain autotiling, custom data per tile, set_cell and terrain painting at runtime, identifying the tile a body touched, and migrating old TileMap nodes. Use when \"set up a tileset\", \"autotile in Godot 4\", \"terrain painting\", \"tiles have no collision\", \"change tiles at runtime\", \"procedural tilemap\", \"TileMap is deprecated\", or \"which tile did the player hit\"."
+  },
+  {
+    "name": "godot-ui",
+    "group": "godot",
+    "path": "skills/godot/godot-ui",
+    "description": "Build Godot 4 game UI that scales and works with mouse, keyboard and gamepad - Control anchors and containers, size flags, a project-wide Theme with type variations, focus and focus neighbours for controller navigation, pause menus, stretch mode and aspect settings for any resolution, and RichTextLabel effects. Use when \"UI doesn't scale\", \"menu not working with gamepad/controller\", \"buttons overlap at other resolutions\", \"make a theme\", \"HUD layout\", \"pause menu\", \"pixel art UI scaling\", \"typewriter text\", or \"clicks don't reach the button\"."
+  },
+  {
+    "name": "unity-addressables",
+    "group": "unity",
+    "path": "skills/unity/unity-addressables",
+    "description": "Loads and unloads Unity content with Addressables without leaks - group layout, keys and labels, AssetReference fields, every load paired with a release, instantiating and releasing instances, remote catalogs and content updates, and build steps for CI. Use when \"replace Resources.Load\", \"memory keeps growing\", \"assets never unload\", \"download content from CDN\", \"DLC / live content update\", \"Addressables build fails in CI\", or \"InvalidKeyException\"."
+  },
+  {
+    "name": "unity-animator",
+    "group": "unity",
+    "path": "skills/unity/unity-animator",
+    "description": "Builds and drives Unity Animator controllers cleanly - hashed parameters, blend trees, layers with avatar masks, root motion with CharacterController or Rigidbody, animation events, override controllers, and knowing when a code tween is the better tool. Use when \"animation doesn't play\", \"transition is slow / laggy\", \"set up locomotion blend tree\", \"upper body attack while running\", \"root motion\", \"animation event not firing\", \"SetTrigger stuck\", or animating UI and props."
+  },
+  {
+    "name": "unity-build-and-ci",
+    "group": "unity",
+    "path": "skills/unity/unity-build-and-ci",
+    "description": "Makes Unity builds reproducible from the command line and CI - Build Profiles in Unity 6, batchmode builds with -executeMethod, IL2CPP vs Mono, managed stripping and link.xml, GitHub Actions with GameCI, and build-size reduction using the Editor log build report. Use when \"build from command line\", \"set up CI for Unity\", \"GitHub Actions Unity build\", \"IL2CPP build crashes but Mono works\", \"type stripped / missing method in build\", \"reduce build size\", or \"build profiles\"."
+  },
+  {
+    "name": "unity-csharp-patterns",
+    "group": "unity",
+    "path": "skills/unity/unity-csharp-patterns",
+    "description": "Writes idiomatic, bug-resistant Unity C# - lifecycle order, serialized private fields, Unity null semantics, cached components, coroutines vs async Awaitable, .meta/GUID safety and assembly definitions. Use when writing or reviewing MonoBehaviours, \"Awake vs Start\", \"GetComponent in Update\", \"missing reference after moving files\", \"broken .meta\", \"should I use async or coroutine\", or adding .asmdef files."
+  },
+  {
+    "name": "unity-input-system",
+    "group": "unity",
+    "path": "skills/unity/unity-input-system",
+    "description": "Sets up Unity's Input System package properly - Input Actions asset, action maps, generated C# class or PlayerInput, rebinding UI with saved overrides, and local multiplayer device pairing. Use when adding controls, \"migrate from Input.GetAxis\", \"new input system not working\", \"rebind keys\", \"save key bindings\", \"gamepad support\", \"split screen / couch co-op\", or \"PlayerInput vs generated class\"."
+  },
+  {
+    "name": "unity-physics",
+    "group": "unity",
+    "path": "skills/unity/unity-physics",
+    "description": "Chooses and wires Unity physics correctly - dynamic vs kinematic Rigidbody vs CharacterController, FixedUpdate rules, interpolation, layers and the collision matrix, allocation-free raycasts and overlaps, triggers, and 2D vs 3D differences. Use when \"character jitters\", \"falls through floor\", \"OnTriggerEnter not called\", \"raycast hits myself\", \"Rigidbody vs CharacterController\", \"velocity is obsolete\", or setting up collisions in 2D or 3D."
+  },
+  {
+    "name": "unity-profiling",
+    "group": "unity",
+    "path": "skills/unity/unity-profiling",
+    "description": "Finds and fixes Unity performance problems with measurements instead of guesses - frame budgets, CPU Profiler on device builds, ProfilerMarker instrumentation, GC allocation hunting, Frame Debugger for draw calls, SRP Batcher / GPU instancing / GPU Resident Drawer, and the Memory Profiler for leaks. Use when \"game is laggy\", \"low FPS on mobile\", \"stutters every few seconds\", \"GC spikes\", \"too many draw calls / batches\", \"memory keeps growing\", \"optimize performance\", or \"is deep profile safe\"."
+  },
+  {
+    "name": "unity-scriptable-objects",
+    "group": "unity",
+    "path": "skills/unity/unity-scriptable-objects",
+    "description": "Uses ScriptableObjects for game data and decoupling - item/enemy/config definitions with CreateAssetMenu, runtime sets, event channels, and the rule that SO assets are read-only templates at runtime. Use when \"where should item stats live\", \"data-driven enemies\", \"ScriptableObject event system\", \"my SO values reset in the build\", \"changes in play mode saved to the asset\", \"runtime set of enemies\", or replacing singletons with assets."
+  },
+  {
+    "name": "unity-ui-toolkit",
+    "group": "unity",
+    "path": "skills/unity/unity-ui-toolkit",
+    "description": "Builds runtime game UI with UI Toolkit (UXML, USS, UIDocument, queries, Unity 6 runtime data binding, ListView) and gamepad navigation, and decides when uGUI with a Canvas Scaler is still the right choice. Use when \"make a main menu\", \"HUD\", \"settings screen\", \"UI Toolkit or uGUI\", \"UI doesn't scale on phones\", \"button clicks don't work\", \"gamepad can't navigate menu\", \"bind health bar to data\", or converting Canvas UI."
+  },
+  {
+    "name": "unity-urp-rendering",
+    "group": "unity",
+    "path": "skills/unity/unity-urp-rendering",
+    "description": "Configures the Universal Render Pipeline for a game - URP asset and renderer setup per quality level, renderer features (including Render Graph custom passes), Shader Graph basics, post-processing Volumes, baked vs realtime lighting with light probes, and the 2D Renderer with 2D lights and shadows. Use when \"set up URP\", \"post processing not showing\", \"bloom doesn't work\", \"make a custom shader\", \"outline / full screen effect\", \"lighting looks flat\", \"bake lighting\", \"2D lights\", or \"pink materials after switching to URP\"."
+  },
+  {
+    "name": "unreal-ai",
+    "group": "unreal",
+    "path": "skills/unreal/unreal-ai",
+    "description": "Build NPC and enemy AI in Unreal Engine 5 with AIController, Behavior Trees and Blackboards, AI Perception, NavMesh pathfinding, EQS queries and StateTree, and choose between Behavior Tree and StateTree. Use when someone says \"make an enemy chase the player in Unreal\", \"AI won't move / MoveTo fails\", \"behavior tree setup\", \"AI can't see the player\", \"AI perception sight\", \"find cover / best position for AI\", \"StateTree vs behavior tree\", or \"navmesh not generating\"."
+  },
+  {
+    "name": "unreal-blueprints",
+    "group": "unreal",
+    "path": "skills/unreal/unreal-blueprints",
+    "description": "Decide what belongs in Blueprint vs C++ in Unreal Engine 5, expose C++ cleanly to Blueprint, and replace Tick and Cast chains with interfaces, event dispatchers and function libraries. Use when someone says \"should this be Blueprint or C++\", \"my Blueprint graph is spaghetti\", \"too many Cast To nodes\", \"how do I call C++ from Blueprint\", \"Blueprint interface vs event dispatcher\", \"Event Tick is slow\", or asks you to edit a .uasset you cannot read."
+  },
+  {
+    "name": "unreal-cpp-gameplay",
+    "group": "unreal",
+    "path": "skills/unreal/unreal-cpp-gameplay",
+    "description": "Write Unreal Engine 5 gameplay C++ that compiles, replicates and survives garbage collection - UCLASS/UPROPERTY/UFUNCTION specifiers, GameMode/GameState/PlayerController/Pawn/PlayerState roles, TObjectPtr, Live Coding vs full rebuild, .Build.cs module dependencies. Use when someone says \"add a C++ class in Unreal\", \"my UPROPERTY isn't showing in the editor\", \"pointer became null / crash after a while\", \"unresolved external symbol\", \"where should this logic live, GameMode or PlayerController\", or \"Live Coding broke my Blueprint\"."
+  },
+  {
+    "name": "unreal-enhanced-input",
+    "group": "unreal",
+    "path": "skills/unreal/unreal-enhanced-input",
+    "description": "Set up Unreal Engine 5 Enhanced Input end to end - Input Actions, Input Mapping Contexts with priorities, triggers and modifiers, binding in C++ with UEnhancedInputComponent, and player key rebinding through Enhanced Input User Settings. Use when someone says \"input not working in Unreal\", \"how do I add a jump/move/look action\", \"WASD moves diagonally wrong\", \"hold to interact\", \"switch controls when entering a vehicle or menu\", \"BindAction\", \"add key rebinding / remap controls\", or \"migrate from the old input system / BindAxis\"."
+  },
+  {
+    "name": "unreal-gameplay-ability-system",
+    "group": "unreal",
+    "path": "skills/unreal/unreal-gameplay-ability-system",
+    "description": "Set up and use Unreal Engine 5's Gameplay Ability System (GAS) correctly - AbilitySystemComponent placement, AttributeSets, GameplayEffects, native GameplayTags, abilities with costs and cooldowns, and client prediction basics, plus when GAS is overkill. Use when someone says \"set up GAS\", \"add health/mana attributes\", \"make a dash/fireball ability\", \"buffs and debuffs\", \"cooldown not working\", \"ability works on server but not client\", \"InitAbilityActorInfo\", or \"should I use the Gameplay Ability System\"."
+  },
+  {
+    "name": "unreal-packaging",
+    "group": "unreal",
+    "path": "skills/unreal/unreal-packaging",
+    "description": "Package, cook and ship Unreal Engine 5 projects reliably - BuildCookRun via RunUAT, pak and IoStore containers, Shipping configuration, platform SDK checks, build size reduction, patching basics and CI automation, plus reading cook logs. Use when someone says \"package my Unreal game\", \"cook failed / packaging failed\", \"works in editor but not in packaged build\", \"missing assets in build\", \"RunUAT command line\", \"reduce Unreal build size\", \"set up CI for Unreal\", or \"make a Shipping build for Steam\"."
+  },
+  {
+    "name": "unreal-ui-umg",
+    "group": "unreal",
+    "path": "skills/unreal/unreal-ui-umg",
+    "description": "Build Unreal Engine 5 UI with UMG that performs well and works with mouse and gamepad - C++ widget bases with BindWidget, event-driven updates instead of property bindings, input modes, CommonUI activatable widgets for gamepad navigation, and the MVVM viewmodel plugin. Use when someone says \"make a HUD / health bar / main menu in Unreal\", \"UMG binding is slow\", \"gamepad can't navigate my menu\", \"mouse cursor stuck / input goes to game while menu open\", \"CommonUI setup\", \"back button\", or \"MVVM viewmodel in UMG\"."
+  },
+  {
+    "name": "roblox-data-saving",
+    "group": "roblox",
+    "path": "skills/roblox/roblox-data-saving",
+    "description": "Save Roblox player data without loss or duplication - DataStoreService with UpdateAsync, session locking across servers, retries that respect request budgets, BindToClose shutdown saves, versioned save schemas with migrations, developer product receipts, and when to use MemoryStore or OrderedDataStore instead. Use when someone says \"save player data in Roblox\", \"data loss / data reset\", \"DataStore throttled / request was added to queue\", \"players duplicating items by server hopping\", \"BindToClose\", \"migrate my save format\", \"leaderboard\", or \"share data between servers\"."
+  },
+  {
+    "name": "roblox-luau-structure",
+    "group": "roblox",
+    "path": "skills/roblox/roblox-luau-structure",
+    "description": "Lay out a Roblox experience's code so server, client and shared logic live in the right containers - services, Script vs LocalScript vs ModuleScript, RunContext, ReplicatedStorage/ServerScriptService layout, single entry points, Rojo file-based projects and strict typed Luau. Use when someone says \"how should I organize my Roblox scripts\", \"LocalScript not running\", \"require returns nil / infinite yield\", \"where do I put ModuleScripts\", \"set up Rojo\", \"use VS Code for Roblox\", \"RunContext\", or \"add types / --!strict to Luau\"."
+  },
+  {
+    "name": "roblox-remotes-and-security",
+    "group": "roblox",
+    "path": "skills/roblox/roblox-remotes-and-security",
+    "description": "Design Roblox client-server communication that exploiters cannot abuse - RemoteEvent, RemoteFunction and UnreliableRemoteEvent usage, server authority, validating every client argument, rate limiting, and sanity-checking hits, purchases and movement. Use when someone says \"my Roblox game is getting exploited\", \"how do I use RemoteEvents\", \"FireServer / OnServerEvent\", \"client sends damage / coins\", \"remote spam\", \"should I use RemoteFunction\", \"validate remote arguments\", or \"anti-cheat for Roblox\"."
+  },
+  {
+    "name": "gamemaker-gml",
+    "group": "gamemaker",
+    "path": "skills/gamemaker/gamemaker-gml",
+    "description": "Write modern GameMaker (2024+ releases) GML that is clean and frame-rate safe - objects and event order, structs and constructors, methods and scope, instance vs object references, rooms, sequences, time sources, delta_time movement, saving with JSON, and safe editing of .yyp/.yy project files from outside the IDE. Use when someone says \"GameMaker code\", \"GML\", \"how do structs/constructors work in GameMaker\", \"obj_enemy.hp changed every enemy\", \"movement speed depends on FPS\", \"play a sequence from code\", \"room_goto\", \"with/other\", or asks you to add objects or events by editing project files."
+  },
+  {
+    "name": "canvas-game-loop",
+    "group": "web",
+    "path": "skills/web/canvas-game-loop",
+    "description": "Build a plain HTML5 Canvas 2D game with no engine - fixed-step loop, crisp devicePixelRatio scaling, keyboard/pointer/gamepad input, pause on tab hide, audio unlock. Use when someone says \"vanilla JS game\", \"canvas game loop\", \"requestAnimationFrame game\", \"no framework\", \"pixel art canvas is blurry\", \"game runs faster on 144Hz\", or \"sound won't play until I click\"."
+  },
+  {
+    "name": "phaser-physics",
+    "group": "web",
+    "path": "skills/web/phaser-physics",
+    "description": "Phaser Arcade Physics done right - bodies and hitboxes, colliders vs overlaps, physics groups with object pooling, Tiled JSON tilemaps with tile collision and object-layer spawns, platformer jump feel, and when to switch to Matter. Use when someone says \"Phaser collision not working\", \"Arcade physics\", \"bullet pool\", \"group.get\", \"Tiled map in Phaser\", \"setCollisionByProperty\", \"player falls through tiles\", \"one-way platform\", or \"Phaser Matter vs Arcade\"."
+  },
+  {
+    "name": "phaser-scenes",
+    "group": "web",
+    "path": "skills/web/phaser-scenes",
+    "description": "Set up and structure a Phaser game - Vite project, game config, Scale Manager, scenes and passing data between them, loader with progress bar and asset packs, animations, cameras - for Phaser 3.90 and Phaser 4. Use when someone says \"new Phaser game\", \"Phaser scene\", \"switch scenes\", \"pass data to scene\", \"loading screen\", \"asset pack\", \"Phaser scale mode\", \"camera follow\", \"Phaser with Vite\", or \"upgrade to Phaser 4\"."
+  },
+  {
+    "name": "pixijs-rendering",
+    "group": "web",
+    "path": "skills/web/pixijs-rendering",
+    "description": "Render a 2D game with PixiJS v8 - async Application.init, Assets manifests and bundles, containers and render groups, sprites, spritesheets and AnimatedSprite, ticker-driven fixed-step updates, filters, culling, cleanup - plus v7 to v8 migration. Use when someone says \"PixiJS game\", \"pixi.js v8\", \"Application.init\", \"Assets.load\", \"spritesheet in Pixi\", \"pixi ticker delta\", \"pixi filters slow\", \"upgrade pixi 7 to 8\", or \"app.view is undefined\"."
+  },
+  {
+    "name": "threejs-assets",
+    "group": "web",
+    "path": "skills/web/threejs-assets",
+    "description": "Load and manage 3D assets in three.js - GLTFLoader with DRACOLoader, KTX2Loader and MeshoptDecoder, caching and cloning (including skinned meshes), AnimationMixer with cross-fades, disposing geometry/materials/textures to stop GPU memory leaks, and an asset size budget with an inspector script. Use when someone says \"load GLB in three.js\", \"gltf draco\", \"KTX2 textures\", \"meshopt\", \"AnimationMixer\", \"play animation from glb\", \"clone skinned mesh\", \"three.js memory leak\", \"dispose three.js\", or \"model too big\"."
+  },
+  {
+    "name": "threejs-scene",
+    "group": "web",
+    "path": "skills/web/threejs-scene",
+    "description": "Set up a three.js game scene correctly - WebGLRenderer, scene and camera, resize handling with pixel-ratio caps, lights and environment, colour management and tone mapping, OrbitControls, animation loop with THREE.Timer and a fixed step, shadows, and when to use WebGPURenderer. Use when someone says \"three.js setup\", \"three.js scene is dark / washed out\", \"canvas stretched on resize\", \"OrbitControls\", \"THREE.Clock deprecated\", \"requestAnimationFrame three.js\", \"tone mapping\", or \"WebGPURenderer\"."
+  },
+  {
+    "name": "web-game-shipping",
+    "group": "web",
+    "path": "skills/web/web-game-shipping",
+    "description": "Ship a browser game - Vite production build with relative paths, asset compression (audio, images, models), mobile browser quirks (touch, safe areas, audio unlock, fullscreen, orientation, context loss), PWA/offline, hosting on itch.io and GitHub Pages, and performance on low-end phones, with a build audit script. Use when someone says \"upload to itch.io\", \"deploy to GitHub Pages\", \"game works locally but not online\", \"blank page after build\", \"mobile browser\", \"iPhone fullscreen\", \"rotate to landscape\", \"make it a PWA\", \"offline\", \"game too big\", or \"slow on phones\"."
+  },
+  {
+    "name": "bevy-ecs",
+    "group": "frameworks",
+    "path": "skills/frameworks/bevy-ecs",
+    "description": "Write Bevy games with idiomatic ECS for Bevy 0.20 - App and plugins, components with required components, systems and queries, resources, buffered messages vs observers and events, States with OnEnter/DespawnOnExit, FixedUpdate and system sets, asset loading, and fast compile settings - with version-drift warnings. Use when someone says \"Bevy game\", \"Bevy system not running\", \"Bevy query\", \"EventWriter not found\", \"MessageWriter\", \"Bevy observer\", \"Bevy states\", \"Bevy compile is slow\", \"Bevy plugin\", or \"upgrade Bevy\"."
+  },
+  {
+    "name": "love2d",
+    "group": "frameworks",
+    "path": "skills/frameworks/love2d",
+    "description": "Make 2D games in LÖVE (Love2D) 11.5 with Lua - conf.lua, callbacks, dt and fixed-step movement, love.graphics transforms and cameras, canvases for pixel-perfect integer scaling, quads and sprite batches, audio sources, gamepad input, love.filesystem saves, and packaging as .love and fused executables. Use when someone says \"LÖVE game\", \"love2d\", \"love.update dt\", \"pixel art blurry in love2d\", \"love2d camera\", \"love2d save game\", \"love.filesystem\", \"make a .love file\", \"love2d exe\", or \"fused game\"."
+  },
+  {
+    "name": "monogame",
+    "group": "frameworks",
+    "path": "skills/frameworks/monogame",
+    "description": "Build games with MonoGame 3.8.x in C# - dotnet templates, the Game class lifecycle, the Content Pipeline (MGCB and its editor), SpriteBatch with correct sampler and blend states, pixel-perfect render targets, fixed vs variable timestep, keyboard/mouse/gamepad input with edge detection, and dotnet publish for Windows, macOS and Linux. Use when someone says \"MonoGame project\", \"Content.Load can't find file\", \"MGCB editor\", \"SpriteBatch blurry\", \"MonoGame timestep\", \"IsFixedTimeStep\", \"MonoGame input pressed once\", \"publish MonoGame game\", or \"XNA\"."
+  },
+  {
+    "name": "pygame-ce",
+    "group": "frameworks",
+    "path": "skills/frameworks/pygame-ce",
+    "description": "Build 2D games with pygame-ce 2.5 - main loop with Clock and delta time (or fixed step), sprites and groups, Rect/FRect collision with tiles, convert/convert_alpha, pixel-art scaling with SCALED, mixer sounds and music, input including just-pressed keys and controllers, and packaging with PyInstaller or pygbag for the web. Use when someone says \"pygame game\", \"pygame-ce\", \"pygame is slow\", \"pygame sprite collision\", \"pygame delta time\", \"pygame fullscreen scaling\", \"pygame sound not playing\", \"pygame to exe\", \"pygbag\", or \"pygame in the browser\"."
+  },
+  {
+    "name": "raylib",
+    "group": "frameworks",
+    "path": "skills/frameworks/raylib",
+    "description": "Make games with raylib 5.5-6.x in C - window and game loop with a fixed step, textures and drawing, Camera2D and Camera3D, audio with music streaming, integer-scaled render textures for pixel art, gamepad and mouse input, CMake builds with FetchContent, and web builds with emscripten - plus notes for bindings in other languages. Use when someone says \"raylib game\", \"raylib C\", \"raylib render texture upside down\", \"raylib pixel perfect\", \"raylib camera\", \"raylib music not playing\", \"raylib CMake\", \"raylib web build\", \"emscripten raylib\", or \"raylib-cs / pyray / raylib-rs\"."
+  },
+  {
+    "name": "audio-mixing",
+    "group": "systems",
+    "path": "skills/systems/audio-mixing",
+    "description": "Sets up a game audio mix - bus layout (master, music, sfx, voice, ui), volume sliders that map to decibels properly, ducking under dialogue, adaptive music with layers, stingers and beat-synced transitions, sound variation with pitch/volume randomisation and round robin, voice limits, and loudness targets. Use when the user says \"volume slider doesn't feel right\", \"set up audio buses\", \"audio mixer\", \"music too loud over dialogue\", \"ducking\", \"adaptive music\", \"dynamic music\", \"switch music on the beat\", \"same sound gets annoying\", \"too many sounds at once\", \"audio clipping\" or \"how loud should my game be\"."
+  },
+  {
+    "name": "camera-systems",
+    "group": "systems",
+    "path": "skills/systems/camera-systems",
+    "description": "Builds game cameras that feel smooth and never jitter - 2D follow with deadzone and look-ahead, frame-rate independent smoothing, room and level bounds, pixel-perfect snapping, third-person orbit with wall collision, trauma-based screen shake and split-screen. Use when the user says \"camera follow\", \"camera is jittery\", \"smooth camera\", \"camera lag\", \"keep camera inside the level\", \"room transitions\", \"pixel perfect camera\", \"third person camera goes through walls\", \"orbit camera\", \"screen shake\" or \"split screen\"."
+  },
+  {
+    "name": "dialogue-and-quests",
+    "group": "systems",
+    "path": "skills/systems/dialogue-and-quests",
+    "description": "Build branching dialogue and quest tracking that writers can edit without touching code - dialogue graphs as JSON, conditions and variables, when to use Ink or Yarn Spinner instead, quest state machines with event-driven objectives, localization keys from day one, and contextual barks with cooldowns. Use when adding NPC conversations, \"dialogue system\", dialogue trees or choices, \"quest system\", quest log, objectives like \"kill 5 wolves\", translating game text, or enemies and NPCs that comment on what happens."
+  },
+  {
+    "name": "enemy-ai",
+    "group": "systems",
+    "path": "skills/systems/enemy-ai",
+    "description": "Design and build enemy and NPC AI that is fun to fight - choose between FSM, behaviour tree, utility AI and GOAP, pathfind with A* or a navmesh, move with steering behaviours, perceive with sight cones and hearing, and keep it fair and readable with telegraphs, reaction delays and attack tokens. Use when enemies feel dumb or unfair, \"enemy AI\", \"make the enemy chase the player\", \"pathfinding\", \"line of sight\", \"patrol and alert\", \"enemies all attack at once\", or choosing an AI architecture."
+  },
+  {
+    "name": "game-accessibility",
+    "group": "systems",
+    "path": "skills/systems/game-accessibility",
+    "description": "Applies a practical accessibility checklist to a game - subtitles with speaker names and sizes, colour-blind-safe palettes with shape cues instead of only filters, remapping, difficulty and assist options, hold/toggle, reduce motion and flash limits, screen reader basics for menus, cognitive load - and explains how to test each item. Use when the user says \"make my game accessible\", \"accessibility options\", \"colourblind mode\", \"colorblind\", \"subtitles\", \"captions\", \"difficulty options\", \"assist mode\", \"screen reader\", \"photosensitivity\", \"epilepsy warning\" or \"accessibility review\"."
+  },
+  {
+    "name": "game-juice",
+    "group": "systems",
+    "path": "skills/systems/game-juice",
+    "description": "Adds game feel to actions - hit-stop, screen shake, squash and stretch, flashes, particles, easing, layered sound and controller rumble - planned with a per-event juice budget so the game stays readable, plus reduce-motion and flash settings. Use when the user says \"make it feel better\", \"add juice\", \"game feels flat\", \"hits have no impact\", \"add hit stop\", \"freeze frame\", \"squash and stretch\", \"hit flash\", \"make the button feel nice\", \"add rumble\" or \"too much screen shake\"."
+  },
+  {
+    "name": "game-loop-and-timing",
+    "group": "systems",
+    "path": "skills/systems/game-loop-and-timing",
+    "description": "Build a game loop that behaves the same at 30, 60 or 240 fps - fixed timestep with an accumulator, render interpolation, frame-rate independent smoothing, pause and slow motion, deterministic replays. Use when physics \"feels different on my friend's PC\", movement speeds up on high refresh monitors, lerp smoothing is jittery, you need a pause menu or bullet time, or you want replays or lockstep that stay in sync."
+  },
+  {
+    "name": "hud-and-menus",
+    "group": "systems",
+    "path": "skills/systems/hud-and-menus",
+    "description": "Designs and builds a readable HUD and a complete menu system - information hierarchy, a menu flow map, a menu stack with gamepad/keyboard focus navigation, pause rules, the settings players expect, safe areas, UI scaling and damage numbers. Use when the user says \"make a HUD\", \"health bar\", \"main menu\", \"pause menu\", \"settings menu\", \"options screen\", \"menu doesn't work with controller\", \"UI focus\", \"UI is cut off on TV / phone notch\", \"UI too small on 4K\", \"UI scaling\" or \"damage numbers\"."
+  },
+  {
+    "name": "input-and-rebinding",
+    "group": "systems",
+    "path": "skills/systems/input-and-rebinding",
+    "description": "Builds an action-based input layer with stick deadzones, input buffering, player rebinding saved to disk, button prompts that follow the last used device, and hold/toggle accessibility options. Use when the user says \"add controller support\", \"let players rebind keys\", \"remap controls\", \"stick drift\", \"deadzone\", \"jump feels unresponsive\", \"input buffer\", \"show Xbox/PlayStation button icons\", \"switch prompts between keyboard and gamepad\" or \"add touch controls\"."
+  },
+  {
+    "name": "inventory-and-items",
+    "group": "systems",
+    "path": "skills/systems/inventory-and-items",
+    "description": "Build an item and inventory system that stays correct and saveable - item definitions as data versus item instances with their own state, stacking rules, slot grids, equipment slots, crafting recipes in JSON, serialization by id, and UI that updates through events instead of polling. Use when adding an inventory, \"item system\", stackable items, hotbar, equipment or gear slots, crafting, loot with random stats, \"items duplicate when I drag them\", or inventory UI that gets out of sync."
+  },
+  {
+    "name": "localization",
+    "group": "systems",
+    "path": "skills/systems/localization",
+    "description": "Makes a game translatable and correct in other languages - string tables with keys, named placeholders, ICU plural and gender rules, font fallback for CJK and Arabic/Hebrew right-to-left text, layout that survives text expansion, pseudo-localization (script included), locale-aware dates and numbers, and the gettext/CSV tooling per engine. Use when the user says \"localize my game\", \"add translations\", \"translate to Japanese/Arabic/German\", \"i18n\", \"string table\", \"plurals\", \"text doesn't fit in German\", \"Chinese characters show as boxes\", \"right-to-left\", \"pseudo-localization\" or \"Godot CSV translation\"."
+  },
+  {
+    "name": "multiplayer-netcode",
+    "group": "systems",
+    "path": "skills/systems/multiplayer-netcode",
+    "description": "Plan and build online multiplayer that feels responsive and resists cheating - choose an authority model (server-authoritative, host, P2P lockstep, rollback), set tick and send rates, snapshot interpolation, client-side prediction with server reconciliation, lag compensation for hit detection, bandwidth budgets, cheat basics, and the right engine stack (Godot high-level multiplayer, Unity Netcode for GameObjects, Fish-Net, Mirror, Unreal replication, Colyseus, Nakama). Use when adding online multiplayer or co-op, \"netcode\", \"players rubber-band\", \"movement feels laggy online\", \"shots miss on my screen\", lag, desync, choosing a networking library, or estimating server bandwidth."
+  },
+  {
+    "name": "performance-budgets",
+    "group": "systems",
+    "path": "skills/systems/performance-budgets",
+    "description": "Sets frame-time budgets and finds what actually costs time - budget math for 60/120 fps, profiling on target hardware with each engine's tools, a CPU-bound vs GPU-bound test, draw calls and batching, overdraw, object pooling, garbage collection and allocations, LOD and culling, and mobile thermal limits. Use when the user says \"my game is laggy\", \"low FPS\", \"stutter\", \"frame drops\", \"optimize my game\", \"too many draw calls\", \"GC spikes\", \"object pooling\", \"phone gets hot\", \"performance budget\" or \"is it CPU or GPU bound\"."
+  },
+  {
+    "name": "procedural-generation",
+    "group": "systems",
+    "path": "skills/systems/procedural-generation",
+    "description": "Generate levels, caves, terrain and loot that are reproducible from a seed and always playable - seeded RNG discipline, BSP room-and-corridor dungeons, cellular automata caves, layered noise terrain, wave function collapse, and reachability checks with flood fill. Use when making a roguelike dungeon generator, \"random map\", \"procedural caves\", Perlin or simplex noise terrain, daily seed challenges, \"same seed gives different levels\", or levels that sometimes spawn unreachable rooms."
+  },
+  {
+    "name": "save-systems",
+    "group": "systems",
+    "path": "skills/systems/save-systems",
+    "description": "Build save and load that never loses progress and survives game updates - choosing what to save, a versioned save schema, atomic writes with temp file and rename, a backup copy, save slots and autosave, a migration chain for old saves, cloud save conflicts, and corruption detection with a checksum. Use when adding save/load, \"save game\", \"save slots\", \"autosave\", players report corrupted or lost saves, a patch broke old saves, Steam Cloud or cross-device sync conflicts, or choosing JSON vs binary for saves."
+  },
+  {
+    "name": "state-machines",
+    "group": "systems",
+    "path": "skills/systems/state-machines",
+    "description": "Pick and build the right finite state machine for player controllers, enemies, doors, UI flow and game phases - enum FSM, state objects, hierarchical states, pushdown stack for menus, data-driven transition tables, on-screen debug overlay - and know when to switch to a behaviour tree. Use when code is full of isJumping/isAttacking booleans, \"player can attack while dead\", menus that forget where to return, spaghetti if/else in update, or you ask \"how do I structure character states\"."
+  },
+  {
+    "name": "asset-licensing",
+    "group": "art-audio",
+    "path": "skills/art-audio/asset-licensing",
+    "description": "Checks the licences of third-party and free game assets (CC0, CC BY, CC BY-SA, NC and ND variants, SIL OFL fonts, GPL/MIT code, store EULAs), keeps an ASSETS.md inventory and an in-game credits list, and flags font, music and AI-generated-asset traps including Steam and itch.io disclosure rules. Use when the user says \"can I use this asset\", \"is this free for commercial use\", \"CC BY attribution\", \"credits file\", \"what licence is this font\", \"can I use this music in my game\", \"Content ID claim\", \"AI art on Steam\", \"AI disclosure itch.io\" or \"audit my game's assets\"."
+  },
+  {
+    "name": "pixel-art-pipeline",
+    "group": "art-audio",
+    "path": "skills/art-audio/pixel-art-pipeline",
+    "description": "Sets up a pixel art pipeline that stays crisp - choosing a base resolution that scales by whole numbers, a shared palette, nearest-neighbour filtering and integer scaling in Godot, Unity, Unreal and web, sprite size and animation timing conventions, Aseprite/LibreSprite export settings, and fixes for mixels and sub-pixel jitter. Use when the user says \"pixel art looks blurry\", \"pixel art game resolution\", \"what resolution for pixel art\", \"pixels look uneven\", \"sprites shimmer when moving\", \"mixels\", \"pixel perfect\", \"export from Aseprite\", \"sprite size\" or \"how many frames for a walk cycle\"."
+  },
+  {
+    "name": "sfx-synthesis",
+    "group": "art-audio",
+    "path": "skills/art-audio/sfx-synthesis",
+    "description": "Makes retro and placeholder sound effects procedurally - oscillators (square, saw, triangle, sine, noise), envelopes, pitch slides, arpeggios, vibrato and filters - with a stdlib-only generator (sfx.py) that writes 16-bit WAV presets for jump, coin, hit, explosion, laser, powerup and blip with seeded variations, plus runtime synthesis notes for Godot, Unity, Unreal and Web Audio. Use when the user says \"I need sound effects\", \"placeholder sounds\", \"retro sfx\", \"8-bit sounds\", \"chiptune jump sound\", \"generate a coin sound\", \"sfxr-style\", \"procedural audio\", \"make variations of this sound\" or \"synthesize sounds in code\"."
+  },
+  {
+    "name": "sprite-sheets",
+    "group": "art-audio",
+    "path": "skills/art-audio/sprite-sheets",
+    "description": "Packs animation frames into texture atlases and slices them in the engine - grid vs packed layouts, padding and edge extrusion against texture bleeding, trim offsets, frame metadata JSON, atlas size limits, and loading rects in Godot, Unity, Unreal and canvas. Ships a stdlib-only packer (pack_sheet.py) that turns a folder of PNG frames into an atlas PNG and JSON. Use when the user says \"make a sprite sheet\", \"pack sprites into an atlas\", \"texture atlas\", \"lines between tiles\", \"texture bleeding\", \"sprite edges show neighbour pixels\", \"slice sprite sheet\", \"load sprite sheet JSON\" or \"reduce draw calls with an atlas\"."
+  },
+  {
+    "name": "deckbuilder",
+    "group": "genres",
+    "path": "skills/genres/deckbuilder",
+    "description": "Builds the core of a deckbuilding card game - card data with a small effect interpreter, draw/hand/discard/exhaust piles, energy, status effects, a deterministic action queue for trigger ordering, reward pools, and balance testing by simulated battles. Use when the user says \"make a deckbuilder\", \"card game like a roguelike deckbuilder\", \"card effects system\", \"draw and discard pile\", \"status effects like poison and block\", \"trigger order bug\" or \"balance my cards\"."
+  },
+  {
+    "name": "idle-incremental",
+    "group": "genres",
+    "path": "skills/genres/idle-incremental",
+    "description": "Builds the maths of an idle or incremental game - big-number storage and formatting, exponential cost scaling with bulk-buy formulas, prestige currency and resets, safe offline progress, and pacing curves, with a script that prints time-to-buy for N generators and flags plateaus. Use when the user says \"make an idle game\", \"clicker game\", \"incremental game\", \"numbers overflow to Infinity\", \"cost scaling formula\", \"buy max\", \"prestige system\", \"offline earnings\" or \"the game gets too slow\"."
+  },
+  {
+    "name": "metroidvania",
+    "group": "genres",
+    "path": "skills/genres/metroidvania",
+    "description": "Plans a metroidvania world - ability gating graph, interconnected map layout, backtracking shortcuts, save rooms, automated sequence-break and softlock checks, and minimap data with explored state. Use when the user says \"make a metroidvania\", \"ability gates\", \"lock and key progression\", \"map design for backtracking\", \"shortcut doors\", \"where to put save rooms\", \"check for sequence breaks\", \"softlock\" or \"minimap\"."
+  },
+  {
+    "name": "platformer",
+    "group": "genres",
+    "path": "skills/genres/platformer",
+    "description": "Designs and tunes a 2D platformer controller and levels - jump arc from height and time-to-apex, coyote time, jump buffering, variable jump height, corner correction, run acceleration, readable level layout and checkpoints. Use when the user says \"my jump feels floaty\", \"make a platformer\", \"tune the jump\", \"add coyote time\", \"jump buffer\", \"the controls feel slippery\", \"design platformer levels\" or \"where do checkpoints go\"."
+  },
+  {
+    "name": "puzzle-design",
+    "group": "genres",
+    "path": "skills/genres/puzzle-design",
+    "description": "Designs and builds puzzle games - match-3 boards with cascades and move detection, Sokoban-style block pushing, grid logic puzzles, teaching mechanics through level order, and proving levels solvable with a solver, including a BFS Sokoban solver script with deadlock pruning. Use when the user says \"make a puzzle game\", \"match-3\", \"sokoban\", \"block pushing puzzle\", \"is this level solvable\", \"level progression for puzzles\", \"teach the mechanic without a tutorial\" or \"generate puzzles\"."
+  },
+  {
+    "name": "roguelike",
+    "group": "genres",
+    "path": "skills/genres/roguelike",
+    "description": "Structures a roguelike or roguelite - run and floor structure, seeded procedural floors, permadeath with meta-progression, item pools and synergies, daily seeded runs, and balancing with automated run simulations. Use when the user says \"make a roguelike\", \"roguelite run structure\", \"procedural dungeon floors\", \"permadeath\", \"meta progression\", \"item synergies\", \"daily run with a seed\" or \"the runs feel samey\"."
+  },
+  {
+    "name": "top-down-shooter",
+    "group": "genres",
+    "path": "skills/genres/top-down-shooter",
+    "description": "Builds a top-down or twin-stick shooter - stick and mouse aiming with dead zones, bullet patterns, object pooling for thousands of bullets, a spawn director that paces enemies, hit feedback, and difficulty ramps. Use when the user says \"twin-stick shooter\", \"top-down shooter\", \"bullet hell patterns\", \"too many bullets lag\", \"object pool for bullets\", \"enemy spawner\", \"waves of enemies\" or \"make shooting feel good\"."
+  },
+  {
+    "name": "tower-defense",
+    "group": "genres",
+    "path": "skills/genres/tower-defense",
+    "description": "Builds and balances a tower defense game - fixed paths versus player mazing, a JSON wave data format, enemy archetypes, tower targeting modes, gold economy curves and difficulty spikes, with a script that simulates income and spend per wave and flags waves the economy can't support. Use when the user says \"make a tower defense\", \"wave design\", \"tower targeting first/last/strongest\", \"mazing\", \"TD economy\", \"this wave is too hard\" or \"balance my waves\"."
+  },
+  {
+    "name": "visual-novel",
+    "group": "genres",
+    "path": "skills/genres/visual-novel",
+    "description": "Builds a visual novel or narrative game - choosing a script format (Ren'Py, or Ink/Yarn inside an engine), branching with flags, routes and endings tracking across playthroughs, backlog, skip-read and auto modes, save anywhere, text speed and accessibility options. Use when the user says \"make a visual novel\", \"dating sim\", \"branching dialogue\", \"Ren'Py script\", \"Ink story\", \"Yarn dialogue\", \"track endings\", \"skip read text\", \"auto mode\", \"backlog\" or \"save anywhere in dialogue\"."
+  },
+  {
+    "name": "game-design-doc",
+    "group": "production",
+    "path": "skills/production/game-design-doc",
+    "description": "Writes and maintains a one-page game design document kept next to the code - pitch, design pillars, core loop, mechanics table, scope tiers, key numbers and a change log - and keeps it current as the game changes, using the bundled templates/GDD.md. Use when the user says \"write a GDD\", \"game design document\", \"design doc for my game\", \"define the core loop\", \"what are my pillars\", \"scope my game\", \"my game keeps growing\" or \"update the design doc\"."
+  },
+  {
+    "name": "game-jam",
+    "group": "production",
+    "path": "skills/production/game-jam",
+    "description": "Plans and runs a game jam entry against the clock - an hour-by-hour plan for 48 or 72 hours, a cut list decided up front, what to build first, placeholder art and audio, and a submission checklist (builds, web build, page, screenshots) for the developer to submit. Use when the user says \"game jam\", \"Ludum Dare\", \"GMTK jam\", \"48 hour jam\", \"72 hour jam\", \"jam starts tomorrow\", \"plan my jam\", \"what should I cut\" or \"jam submission checklist\"."
+  },
+  {
+    "name": "itch-release",
+    "group": "production",
+    "path": "skills/production/itch-release",
+    "description": "Prepares and ships a game on itch.io - butler push commands with channels and version numbers, HTML5 build settings (viewport size, SharedArrayBuffer option, fullscreen button, mobile), project page setup, and devlogs, with uploads and publishing left to the developer unless they ask. Use when the user says \"upload to itch\", \"itch.io page\", \"butler push\", \"my web build doesn't work on itch\", \"SharedArrayBuffer error\", \"HTML5 game on itch\", \"itch channels\" or \"write a devlog\"."
+  },
+  {
+    "name": "mobile-store-release",
+    "group": "production",
+    "path": "skills/production/mobile-store-release",
+    "description": "Prepares a mobile game for Google Play and the Apple App Store - Android App Bundles, upload keys and Play App Signing, target API level, Play Console testing tracks; iOS Xcode archives, TestFlight, the privacy manifest and App Review guideline checks; icon and splash sizes; age ratings and store forms - with every submission left to the developer. Use when the user says \"publish to Google Play\", \"release on the App Store\", \"build an AAB\", \"keystore\", \"target API level\", \"TestFlight\", \"privacy manifest\", \"app icon sizes\", \"age rating\" or \"my app was rejected\"."
+  },
+  {
+    "name": "playtesting",
+    "group": "production",
+    "path": "skills/production/playtesting",
+    "description": "Plans and runs playtests and turns them into fixes - session scripts with think-aloud and silent observation, how to avoid leading players, what to record, telemetry events worth logging, survey questions, and converting notes into a prioritised fix list. Use when the user says \"playtest my game\", \"how do I run a playtest\", \"what should I ask testers\", \"players are confused\", \"add analytics events\", \"telemetry for my game\", \"feedback survey\" or \"turn playtest notes into tasks\"."
+  },
+  {
+    "name": "steam-release",
+    "group": "production",
+    "path": "skills/production/steam-release",
+    "description": "Prepares a game for release on Steam - the Steamworks setup steps the developer does, depots and SteamPipe/SteamCMD upload scripts (app_build VDF), beta branches, store page asset sizes, review and Coming Soon timing, and achievements and Steam Cloud basics, leaving payment, uploads, publishing and pricing to the developer. Use when the user says \"release on Steam\", \"Steamworks setup\", \"upload my build to Steam\", \"SteamCMD\", \"SteamPipe\", \"app_build vdf\", \"Steam beta branch\", \"Steam store page images\", \"Steam achievements\" or \"Steam Cloud saves\"."
+  }
+]

@@ -1,0 +1,280 @@
+{
+  "name": "gamecraft",
+  "owner": {
+    "name": "aimwear23"
+  },
+  "metadata": {
+    "description": "Agent skills for making games: engines, systems, genres and shipping.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "gamecraft",
+      "description": "All 81 gamecraft game-development skills, with the router that picks the right ones.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/gamecraft",
+        "./skills/godot/godot-animation",
+        "./skills/godot/godot-character-2d",
+        "./skills/godot/godot-character-3d",
+        "./skills/godot/godot-export-and-ci",
+        "./skills/godot/godot-gdscript-style",
+        "./skills/godot/godot-physics",
+        "./skills/godot/godot-save-and-resources",
+        "./skills/godot/godot-scenes-and-nodes",
+        "./skills/godot/godot-shaders",
+        "./skills/godot/godot-signals",
+        "./skills/godot/godot-tilemaps",
+        "./skills/godot/godot-ui",
+        "./skills/unity/unity-addressables",
+        "./skills/unity/unity-animator",
+        "./skills/unity/unity-build-and-ci",
+        "./skills/unity/unity-csharp-patterns",
+        "./skills/unity/unity-input-system",
+        "./skills/unity/unity-physics",
+        "./skills/unity/unity-profiling",
+        "./skills/unity/unity-scriptable-objects",
+        "./skills/unity/unity-ui-toolkit",
+        "./skills/unity/unity-urp-rendering",
+        "./skills/unreal/unreal-ai",
+        "./skills/unreal/unreal-blueprints",
+        "./skills/unreal/unreal-cpp-gameplay",
+        "./skills/unreal/unreal-enhanced-input",
+        "./skills/unreal/unreal-gameplay-ability-system",
+        "./skills/unreal/unreal-packaging",
+        "./skills/unreal/unreal-ui-umg",
+        "./skills/roblox/roblox-data-saving",
+        "./skills/roblox/roblox-luau-structure",
+        "./skills/roblox/roblox-remotes-and-security",
+        "./skills/gamemaker/gamemaker-gml",
+        "./skills/web/canvas-game-loop",
+        "./skills/web/phaser-physics",
+        "./skills/web/phaser-scenes",
+        "./skills/web/pixijs-rendering",
+        "./skills/web/threejs-assets",
+        "./skills/web/threejs-scene",
+        "./skills/web/web-game-shipping",
+        "./skills/frameworks/bevy-ecs",
+        "./skills/frameworks/love2d",
+        "./skills/frameworks/monogame",
+        "./skills/frameworks/pygame-ce",
+        "./skills/frameworks/raylib",
+        "./skills/systems/audio-mixing",
+        "./skills/systems/camera-systems",
+        "./skills/systems/dialogue-and-quests",
+        "./skills/systems/enemy-ai",
+        "./skills/systems/game-accessibility",
+        "./skills/systems/game-juice",
+        "./skills/systems/game-loop-and-timing",
+        "./skills/systems/hud-and-menus",
+        "./skills/systems/input-and-rebinding",
+        "./skills/systems/inventory-and-items",
+        "./skills/systems/localization",
+        "./skills/systems/multiplayer-netcode",
+        "./skills/systems/performance-budgets",
+        "./skills/systems/procedural-generation",
+        "./skills/systems/save-systems",
+        "./skills/systems/state-machines",
+        "./skills/art-audio/asset-licensing",
+        "./skills/art-audio/pixel-art-pipeline",
+        "./skills/art-audio/sfx-synthesis",
+        "./skills/art-audio/sprite-sheets",
+        "./skills/genres/deckbuilder",
+        "./skills/genres/idle-incremental",
+        "./skills/genres/metroidvania",
+        "./skills/genres/platformer",
+        "./skills/genres/puzzle-design",
+        "./skills/genres/roguelike",
+        "./skills/genres/top-down-shooter",
+        "./skills/genres/tower-defense",
+        "./skills/genres/visual-novel",
+        "./skills/production/game-design-doc",
+        "./skills/production/game-jam",
+        "./skills/production/itch-release",
+        "./skills/production/mobile-store-release",
+        "./skills/production/playtesting",
+        "./skills/production/steam-release"
+      ]
+    },
+    {
+      "name": "gamecraft-godot",
+      "description": "Godot: Godot 4 (GDScript). Includes the router.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/gamecraft",
+        "./skills/godot/godot-animation",
+        "./skills/godot/godot-character-2d",
+        "./skills/godot/godot-character-3d",
+        "./skills/godot/godot-export-and-ci",
+        "./skills/godot/godot-gdscript-style",
+        "./skills/godot/godot-physics",
+        "./skills/godot/godot-save-and-resources",
+        "./skills/godot/godot-scenes-and-nodes",
+        "./skills/godot/godot-shaders",
+        "./skills/godot/godot-signals",
+        "./skills/godot/godot-tilemaps",
+        "./skills/godot/godot-ui"
+      ]
+    },
+    {
+      "name": "gamecraft-unity",
+      "description": "Unity: Unity 6 (C#). Includes the router.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/gamecraft",
+        "./skills/unity/unity-addressables",
+        "./skills/unity/unity-animator",
+        "./skills/unity/unity-build-and-ci",
+        "./skills/unity/unity-csharp-patterns",
+        "./skills/unity/unity-input-system",
+        "./skills/unity/unity-physics",
+        "./skills/unity/unity-profiling",
+        "./skills/unity/unity-scriptable-objects",
+        "./skills/unity/unity-ui-toolkit",
+        "./skills/unity/unity-urp-rendering"
+      ]
+    },
+    {
+      "name": "gamecraft-unreal",
+      "description": "Unreal: Unreal Engine 5 (C++ and Blueprint). Includes the router.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/gamecraft",
+        "./skills/unreal/unreal-ai",
+        "./skills/unreal/unreal-blueprints",
+        "./skills/unreal/unreal-cpp-gameplay",
+        "./skills/unreal/unreal-enhanced-input",
+        "./skills/unreal/unreal-gameplay-ability-system",
+        "./skills/unreal/unreal-packaging",
+        "./skills/unreal/unreal-ui-umg"
+      ]
+    },
+    {
+      "name": "gamecraft-roblox",
+      "description": "Roblox: Roblox (Luau). Includes the router.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/gamecraft",
+        "./skills/roblox/roblox-data-saving",
+        "./skills/roblox/roblox-luau-structure",
+        "./skills/roblox/roblox-remotes-and-security"
+      ]
+    },
+    {
+      "name": "gamecraft-gamemaker",
+      "description": "GameMaker: GameMaker (GML). Includes the router.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/gamecraft",
+        "./skills/gamemaker/gamemaker-gml"
+      ]
+    },
+    {
+      "name": "gamecraft-web",
+      "description": "Web: Browser games: Canvas, Phaser, PixiJS, three.js. Includes the router.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/gamecraft",
+        "./skills/web/canvas-game-loop",
+        "./skills/web/phaser-physics",
+        "./skills/web/phaser-scenes",
+        "./skills/web/pixijs-rendering",
+        "./skills/web/threejs-assets",
+        "./skills/web/threejs-scene",
+        "./skills/web/web-game-shipping"
+      ]
+    },
+    {
+      "name": "gamecraft-frameworks",
+      "description": "Code frameworks: Bevy, pygame-ce, LÖVE, MonoGame, raylib. Includes the router.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/gamecraft",
+        "./skills/frameworks/bevy-ecs",
+        "./skills/frameworks/love2d",
+        "./skills/frameworks/monogame",
+        "./skills/frameworks/pygame-ce",
+        "./skills/frameworks/raylib"
+      ]
+    },
+    {
+      "name": "gamecraft-systems",
+      "description": "Game systems: Engine-neutral systems every game needs. Includes the router.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/gamecraft",
+        "./skills/systems/audio-mixing",
+        "./skills/systems/camera-systems",
+        "./skills/systems/dialogue-and-quests",
+        "./skills/systems/enemy-ai",
+        "./skills/systems/game-accessibility",
+        "./skills/systems/game-juice",
+        "./skills/systems/game-loop-and-timing",
+        "./skills/systems/hud-and-menus",
+        "./skills/systems/input-and-rebinding",
+        "./skills/systems/inventory-and-items",
+        "./skills/systems/localization",
+        "./skills/systems/multiplayer-netcode",
+        "./skills/systems/performance-budgets",
+        "./skills/systems/procedural-generation",
+        "./skills/systems/save-systems",
+        "./skills/systems/state-machines"
+      ]
+    },
+    {
+      "name": "gamecraft-art-audio",
+      "description": "Art and audio: Pixel art, sprite sheets, sound effects, licences. Includes the router.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/gamecraft",
+        "./skills/art-audio/asset-licensing",
+        "./skills/art-audio/pixel-art-pipeline",
+        "./skills/art-audio/sfx-synthesis",
+        "./skills/art-audio/sprite-sheets"
+      ]
+    },
+    {
+      "name": "gamecraft-genres",
+      "description": "Genres: Design rules and numbers per genre. Includes the router.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/gamecraft",
+        "./skills/genres/deckbuilder",
+        "./skills/genres/idle-incremental",
+        "./skills/genres/metroidvania",
+        "./skills/genres/platformer",
+        "./skills/genres/puzzle-design",
+        "./skills/genres/roguelike",
+        "./skills/genres/top-down-shooter",
+        "./skills/genres/tower-defense",
+        "./skills/genres/visual-novel"
+      ]
+    },
+    {
+      "name": "gamecraft-production",
+      "description": "Production: Jams, design docs, playtests and store releases. Includes the router.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/gamecraft",
+        "./skills/production/game-design-doc",
+        "./skills/production/game-jam",
+        "./skills/production/itch-release",
+        "./skills/production/mobile-store-release",
+        "./skills/production/playtesting",
+        "./skills/production/steam-release"
+      ]
+    }
+  ]
+}
