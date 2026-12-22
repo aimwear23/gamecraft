@@ -130,13 +130,17 @@ func _check_tiles() -> void:
 		var layer := col.get_collider() as TileMapLayer
 		if layer == null:
 			continue
-		var cell: Vector2i = layer.get_coords_for_body_rid(col.get_collider_rid())
+		# Step just inside the surface that was hit, then ask which cell that is.
+		var inside: Vector2 = col.get_position() - col.get_normal()
+		var cell: Vector2i = layer.local_to_map(layer.to_local(inside))
 		var data := layer.get_cell_tile_data(cell)
 		if data and data.get_custom_data("damage") > 0:
 			take_damage(data.get_custom_data("damage"))
 ```
 
-For overlap checks (`Area2D.body_shape_entered`), use the `body_rid` argument with `get_coords_for_body_rid`.
+Do not use `get_coords_for_body_rid` for this on 4.5+: bodies are merged per physics quadrant, so it returns the
+quadrant, not the cell. For overlap checks (`Area2D.body_shape_entered`), sample cells with `local_to_map`, or set
+`physics_quadrant_size = 1` on that layer (one body per cell, seams come back) and pass it the `body_rid`.
 For "what am I standing on" without collision (footstep sounds), sample the cell under the feet with
 `local_to_map`.
 

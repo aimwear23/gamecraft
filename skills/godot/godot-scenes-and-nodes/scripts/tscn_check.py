@@ -25,8 +25,9 @@ SKIP_DIRS = {".godot", ".import", ".git"}
 HEADER_UID = re.compile(r'^\[gd_(?:scene|resource)\b[^\]]*\buid="(uid://[^"]+)"')
 EXT_RES = re.compile(r'^\[ext_resource\b(?P<attrs>[^\]]*)\]\s*$')
 SUB_RES = re.compile(r'^\[sub_resource\b[^\]]*\bid="(?P<id>[^"]+)"')
-NODE = re.compile(r'^\[node\b(?P<attrs>[^\]]*)\]\s*$')
-CONN = re.compile(r'^\[connection\b(?P<attrs>[^\]]*)\]\s*$')
+# Attributes may hold arrays, e.g. groups=["enemies"], so match up to the last bracket on the line.
+NODE = re.compile(r'^\[node\b(?P<attrs>.*)\]\s*$')
+CONN = re.compile(r'^\[connection\b(?P<attrs>.*)\]\s*$')
 ATTR = re.compile(r'(\w+)=(?:"((?:[^"\\]|\\.)*)"|(\S+))')
 REF = re.compile(r'\b(ExtResource|SubResource)\(\s*"([^"]+)"\s*\)')
 
@@ -154,7 +155,8 @@ def check_file(root, full, uid_map, by_basename, fix, problems):
                 root_seen = True
                 path = "."
             else:
-                if parent != "." and parent not in nodes and not any(
+                # An instanced root (inherited scene) has nodes that this file does not list.
+                if parent != "." and parent not in nodes and "." not in instanced and not any(
                         parent == i or parent.startswith(i + "/") for i in instanced):
                     report(no, "bad-parent", 'node "%s" has parent "%s" which is not declared above' % (name, parent))
                 path = name if parent == "." else parent + "/" + name
@@ -169,7 +171,7 @@ def check_file(root, full, uid_map, by_basename, fix, problems):
                 p = a.get(key)
                 if p is None or p == "." or p in nodes:
                     continue
-                if any(p.startswith(i + "/") for i in instanced):
+                if "." in instanced or any(p.startswith(i + "/") for i in instanced):
                     continue
                 report(no, "bad-connection", 'connection %s="%s" (signal %s) names a node not in this scene'
                        % (key, p, a.get("signal", "?")))

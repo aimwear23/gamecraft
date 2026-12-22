@@ -189,22 +189,38 @@ func _step_up(delta: float) -> void:
 	if motion.length_squared() < 0.000001:
 		return
 	var hit := KinematicCollision3D.new()
-	if not test_move(global_transform, motion, hit):
+	if not test_move(global_transform, motion, hit, 0.001, false, 4):
 		return                                     # nothing in the way: no step needed
-	var up := Vector3.UP * max_step_height
+	var riser: int = -1
+	for i in hit.get_collision_count():            # the body may also touch the edge it stands on
+		if hit.get_angle(i, up_direction) > floor_max_angle:
+			riser = i
+			break
+	if riser == -1:
+		return                                     # a slope or low edge: move_and_slide() handles it
+	# Read the height of the tread with a ray just behind the riser. Testing with the body's own shape fails for
+	# capsules: their round bottom touches the step edge, which looks like a steep slope.
+	var into: Vector3 = -hit.get_normal(riser)
+	into.y = 0.0
+	into = into.normalized()
+	var probe: Vector3 = hit.get_position(riser) + into * 0.05
+	probe.y = global_position.y                    # assumes the body's origin is at its feet
+	var query := PhysicsRayQueryParameters3D.create(
+			probe + Vector3.UP * (max_step_height + 0.01), probe, collision_mask, [get_rid()])
+	var tread: Dictionary = get_world_3d().direct_space_state.intersect_ray(query)
+	if tread.is_empty():
+		return                                     # taller than max_step_height: it is a wall
+	if (tread["normal"] as Vector3).angle_to(up_direction) > floor_max_angle:
+		return                                     # landing surface too steep
+	var gained: float = (tread["position"] as Vector3).y - global_position.y
+	if gained < 0.01:
+		return
+	var up := Vector3.UP * (gained + 0.01)
 	if test_move(global_transform, up):
 		return                                     # ceiling too low
-	var raised: Transform3D = global_transform.translated(up)
-	if test_move(raised, motion):
-		return                                     # still blocked: it is a wall, not a step
-	var down_hit := KinematicCollision3D.new()
-	if not test_move(raised.translated(motion), -up, down_hit):
-		return                                     # no ground behind the obstacle
-	if down_hit.get_normal().angle_to(up_direction) > floor_max_angle:
-		return                                     # landing surface too steep
-	var gained: float = max_step_height - down_hit.get_travel().length()
-	if gained > 0.01:
-		global_position.y += gained
+	if test_move(global_transform.translated(up), into * 0.15):
+		return                                     # no room on top of the step
+	global_position += up
 ```
 
 Add `_step_up(delta)` right before `move_and_slide()`. The pop up is instant; smooth the head/camera height with

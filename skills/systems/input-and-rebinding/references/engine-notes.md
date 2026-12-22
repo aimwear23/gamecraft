@@ -70,6 +70,8 @@ func _label() -> String:
 			return OS.get_keycode_string(k)          # label in the user's layout
 		if device_class == "gamepad" and e is InputEventJoypadButton:
 			return "Button %d" % e.button_index      # replace with a glyph lookup
+		if device_class == "gamepad" and e is InputEventJoypadMotion:
+			return "Axis %d%s" % [e.axis, "+" if e.axis_value > 0.0 else "-"]   # triggers and sticks
 	return "-"
 ```
 

@@ -39,8 +39,9 @@ gdscript/warnings/unsafe_call_argument=1
 gdscript/warnings/return_value_discarded=0
 ```
 
-Start the `unsafe_*` group at warn (1); raise to 2 once the warning list is clean. `exclude_addons` is on by
-default, so third-party addons do not break your build. Silence a single justified line with
+Start the `unsafe_*` group at warn (1); raise to 2 once the warning list is clean. Addons are skipped by
+default, so third-party code does not break your build (4.8: `gdscript/warnings/directory_rules` maps `res://addons`
+to 0; older versions: `exclude_addons`). Silence a single justified line with
 `@warning_ignore("unsafe_method_access")`, or a region with `@warning_ignore_start(...)` /
 `@warning_ignore_restore(...)`.
 
@@ -120,7 +121,7 @@ func _die() -> void:                   # 13. private methods
 	died.emit(self)
 	queue_free()
 
-class Hitbox:                          # 14. inner classes last
+class AttackShape:                     # 14. inner classes last
 	var radius: float = 8.0
 ```
 

@@ -68,7 +68,7 @@ uniform sampler2D noise_tex : repeat_enable, filter_linear;
 uniform sampler2D normal_tex : hint_normal;
 uniform sampler2D screen_tex : hint_screen_texture, filter_linear_mipmap;
 uniform sampler2D depth_tex : hint_depth_texture;          // spatial only
-instance uniform float flash : hint_range(0.0, 1.0) = 0.0;  // per instance, spatial (GeometryInstance3D)
+instance uniform float flash : hint_range(0.0, 1.0) = 0.0;  // per instance; 2D too on newer versions (step 3)
 global uniform vec3 player_position;                        // defined in Project Settings > Shader Globals
 group_uniforms Waves;                                       // groups in the inspector
 uniform float wave_speed = 1.0;
@@ -95,7 +95,8 @@ func flash() -> void:
 
 Ways to make a parameter per-object, cheapest first:
 1. 3D: `instance uniform` + `mesh.set_instance_shader_parameter(&"flash", 1.0)`; no material copies, batches well.
-2. 2D: pass data through `modulate`/`self_modulate` (arrives in `COLOR`) when one colour or float is enough.
+2. 2D: `instance uniform` + `sprite.set_instance_shader_parameter(...)` where `CanvasItem` has that method (checked on
+   4.8). Otherwise pass data through `modulate`/`self_modulate` (arrives in `COLOR`) when one colour or float is enough.
 3. Enable **Local to Scene** on the material resource (each scene instance gets its own copy), or `duplicate()` in
    code as above.
 
@@ -170,7 +171,7 @@ VisualShader `.tres` files diff poorly. The visual editor can show its generated
 
 | Symptom | Cause | Fix |
 |---|---|---|
-| All enemies flash together | One shared ShaderMaterial | Instance uniform (3D), Local to Scene, or `duplicate()` |
+| All enemies flash together | One shared ShaderMaterial | Instance uniform, Local to Scene, or `duplicate()` |
 | `set_shader_parameter` has no effect | Name typo or set on a different material (override vs surface) | Match the uniform name exactly; check which material slot is used |
 | Colours look washed out / too dark | Colour uniform missing `source_color` | Add `: source_color` |
 | Outline cut off at sprite edge | No transparent padding around the frame | Add 1-2 px padding in the texture or atlas |

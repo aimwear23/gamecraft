@@ -99,8 +99,11 @@ func load_game() -> Dictionary:
 		var text: String = FileAccess.get_file_as_string(path)
 		var parsed: Variant = JSON.parse_string(text)
 		if parsed is Dictionary:
-			var data: Dictionary = JSON.to_native(parsed)
-			return _migrate(data)
+			# from_native wraps a dictionary as {"type": "Dictionary", "args": [...]}; older saves may be plain JSON.
+			var wrapped: bool = parsed.get("type") is String and parsed.get("args") is Array
+			var data: Variant = JSON.to_native(parsed) if wrapped else parsed
+			if data is Dictionary and not data.is_empty():
+				return _migrate(data)
 		push_warning("Save %s is corrupt, trying backup" % path)
 	return {}
 
@@ -143,7 +146,8 @@ func collect_save() -> Dictionary:
 JSON notes:
 - `JSON.from_native` / `to_native` (4.4+) keep `Vector2`, `Color` and other built-in types through the round trip.
   With plain `JSON.stringify`, a `Vector2` becomes the string `"(1, 2)"`.
-- All JSON numbers come back as `float`: cast with `int(data["health"])` when loading.
+- `from_native` / `to_native` also keep `int` as `int`. In plain JSON every number comes back as `float`: cast with
+  `int(data["health"])` when loading.
 - Leave `full_objects`/`allow_objects` false so no objects (and no scripts) can be created from a save file.
 
 ### 4. Migrate old saves
@@ -257,7 +261,7 @@ func _process(_delta: float) -> void:
 |---|---|---|
 | Saving works in editor, fails in export | Writing to `res://` | Write to `user://` |
 | Changing one enemy's stats changes all | Shared cached Resource | Keep runtime state outside, or `duplicate()` |
-| Loaded health is `100.0` and int checks fail | JSON numbers are floats | Cast on load: `int(...)` |
+| Loaded health is `100.0` and int checks fail | Plain JSON numbers are floats | Cast on load: `int(...)` |
 | Vector2 loads as a String | Plain `JSON.stringify` | `JSON.from_native` / `to_native` (4.4+) or store x/y |
 | Save lost after crash during save | Writing directly over the file | Temp file + rename + `.bak` (step 3) |
 | Old saves crash after update | No version field / migration | Version every save; migrate step by step |

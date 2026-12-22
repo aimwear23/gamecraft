@@ -158,6 +158,7 @@ var _teleport_to: Variant = null
 
 func teleport(target: Vector3) -> void:
 	_teleport_to = target
+	sleeping = false              # a sleeping body never runs _integrate_forces
 
 func _integrate_forces(state: PhysicsDirectBodyState3D) -> void:
 	if _teleport_to != null:
@@ -180,7 +181,7 @@ Differences that break projects when switching:
 
 | Behaviour | Godot Physics | Jolt |
 |---|---|---|
-| Area3D detecting StaticBody3D | Yes | Only with `physics/jolt_physics_3d/simulation/areas_detect_static_bodies` on |
+| Area3D detecting StaticBody3D | Yes | Yes on 4.8. Older versions that have the setting `physics/jolt_physics_3d/simulation/areas_detect_static_bodies` need it on |
 | Raycast `face_index` | Returned | `-1` unless Queries > Enable Ray Cast Face Index is on |
 | Shape margins | Ignored | Used as a convex radius (rounded edges); tune Collisions > Collision Margin Fraction |
 | Joint softness/bias/damping properties | Supported | Mostly unsupported, warning at runtime |
@@ -216,7 +217,7 @@ After switching, play-test triggers on static geometry, any joints, and anything
 |---|---|---|
 | Things pass through each other | Mask of neither side includes the other's layer | Check against the layer table; Debug > Visible Collision Shapes |
 | Area never fires | `monitoring` off, mask wrong, or target has no collision shape | Set mask to the target's layer, keep `monitoring` on |
-| Area3D ignores walls/floors under Jolt | Jolt skips static bodies for areas by default | Enable `areas_detect_static_bodies` |
+| Area3D ignores walls/floors under Jolt | Older versions skip static bodies for areas by default | Enable `areas_detect_static_bodies` (gone in 4.8, where it just works) |
 | "Can't change this state while flushing queries" | Toggling shapes/monitoring or freeing inside a physics callback | `set_deferred(...)` / `call_deferred(...)` / `queue_free()` |
 | RigidBody snaps back after setting position | Engine overwrites the transform | Teleport inside `_integrate_forces` via `state.transform` |
 | RigidBody `body_entered` never fires | Contact monitoring off | `contact_monitor = true`, `max_contacts_reported = 4` |

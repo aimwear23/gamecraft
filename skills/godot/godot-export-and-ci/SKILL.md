@@ -109,6 +109,7 @@ Use an addon when tests need scenes, frames, signals or mocking:
 
 Check the addon's README for the version matching your Godot release; both publish separate branches per minor
 version. Quick parse check of a single script: `godot --headless --path . --check-only --script res://file.gd`.
+It can exit 0 even when the script has a parse error (seen on 4.8), so in CI grep its output for `Parse Error`.
 
 ### 5. GitHub Actions
 
